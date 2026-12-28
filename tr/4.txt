@@ -1,0 +1,124 @@
+Refusé : {}|Refused: {}|Rechazado: {}|Recusado: {}|Abgelehnt: {}|Rifiutato: {}|Geweigerd: {}|Odmowa: {}|Отказано: {}|Reddedildi: {}|مرفوض: {}|被拒绝：{}|拒否: {}|거부됨: {}
+{} ({} processus refusés)|{} ({} processes refused)|{} ({} procesos rechazados)|{} ({} processos recusados)|{} ({} Prozesse abgelehnt)|{} ({} processi rifiutati)|{} ({} processen geweigerd)|{} (odrzucone procesy: {})|{} (отказано процессов: {})|{} ({} işlem reddedildi)|{} (رُفضت {} عملية)|{}（{} 个进程被拒绝）|{} ({} 件拒否)|{} ({}개 거부됨)
+Terminer {} et ce qu'il a lancé ?|End {} and everything it started?|¿Finalizar {} y lo que ha iniciado?|Terminar {} e o que iniciou?|{} und alles Gestartete beenden?|Terminare {} e ciò che ha avviato?|{} en alles wat het startte beëindigen?|Zakończyć {} i to, co uruchomił?|Завершить {} и всё, что она запустила?|{} ve başlattıkları sonlandırılsın mı?|إنهاء {} وكل ما شغّله؟|结束 {} 及其启动的程序？|{} と起動したものを終了しますか？|{} 및 하위 프로그램을 끝낼까요?
+Tout terminer|End all|Finalizar todo|Terminar tudo|Alles beenden|Termina tutto|Alles beëindigen|Zakończ wszystko|Завершить всё|Tümünü sonlandır|إنهاء الكل|全部结束|すべて終了|모두 끝내기
+{} processus non terminés : {}|{} processes not ended: {}|{} procesos sin finalizar: {}|{} processos não terminados: {}|{} Prozesse nicht beendet: {}|{} processi non terminati: {}|{} processen niet beëindigd: {}|Niezakończone procesy ({}): {}|Не завершено процессов: {}: {}|{} işlem sonlandırılamadı: {}|لم تنته {} عملية: {}|{} 个进程未结束：{}|{} 件終了できず: {}|프로세스 {}개 종료 실패: {}
+{} terminé, avec ses sous-programmes|{} ended, with its subprograms|{} finalizado, con sus subprogramas|{} terminado, com os subprogramas|{} samt Unterprogrammen beendet|{} terminato, con i sottoprogrammi|{} en subprogramma's beëindigd|Zakończono {} z podprogramami|{} завершена вместе с подпрограммами|{} alt programlarıyla sonlandırıldı|تم إنهاء {} مع برامجه الفرعية|已结束 {} 及其子程序|{} と子プログラムを終了しました|{} 및 하위 프로그램 종료됨
+{} suspendu|{} suspended|{} suspendido|{} suspenso|{} angehalten|{} sospeso|{} onderbroken|Wstrzymano: {}|Приостановлено: {}|{} askıya alındı|تم تعليق {}|已挂起 {}|{} を中断しました|{} 일시 중단됨
+{} repris|{} resumed|{} reanudado|{} retomado|{} fortgesetzt|{} ripreso|{} hervat|Wznowiono: {}|Возобновлено: {}|{} sürdürüldü|تم استئناف {}|已继续 {}|{} を再開しました|{} 다시 시작됨
+Temps réel|Real time|Tiempo real|Tempo real|Echtzeit|Tempo reale|Realtime|Czas rzeczywisty|Реального времени|Gerçek zamanlı|الوقت الفعلي|实时|リアルタイム|실시간
+Haute|High|Alta|Alta|Hoch|Alta|Hoog|Wysoki|Высокий|Yüksek|عالية|高|高|높음
+Supérieure à la normale|Above normal|Por encima de lo normal|Acima do normal|Höher als normal|Superiore al normale|Hoger dan normaal|Powyżej normalnego|Выше среднего|Normalin üstü|أعلى من العادي|高于正常|通常以上|보통보다 높음
+Normale|Normal|Normal|Normal|Normal|Normale|Normaal|Normalny|Обычный|Normal|عادية|正常|通常|보통
+Inférieure à la normale|Below normal|Por debajo de lo normal|Abaixo do normal|Niedriger als normal|Inferiore al normale|Lager dan normaal|Poniżej normalnego|Ниже среднего|Normalin altı|أقل من العادي|低于正常|通常以下|보통보다 낮음
+Basse|Low|Baja|Baixa|Niedrig|Bassa|Laag|Niski|Низкий|Düşük|منخفضة|低|低|낮음
+Protégé par Windows|Protected by Windows|Protegido por Windows|Protegido pelo Windows|Von Windows geschützt|Protetto da Windows|Beschermd door Windows|Chroniony przez Windows|Защищено Windows|Windows tarafından korunuyor|محمي من Windows|受 Windows 保护|Windows が保護中|Windows가 보호함
+Terminer l'arborescence…|End process tree…|Finalizar el árbol…|Terminar a árvore…|Prozessstruktur beenden…|Termina albero…|Structuur beëindigen…|Zakończ drzewo…|Завершить дерево…|İşlem ağacını sonlandır…|إنهاء شجرة العمليات…|结束进程树…|ツリーごと終了…|프로세스 트리 끝내기…
+Suspendre|Suspend|Suspender|Suspender|Anhalten|Sospendi|Onderbreken|Wstrzymaj|Приостановить|Askıya al|تعليق|挂起|中断|일시 중단
+Priorité|Priority|Prioridad|Prioridade|Priorität|Priorità|Prioriteit|Priorytet|Приоритет|Öncelik|الأولوية|优先级|優先度|우선순위
+Priorité : {}|Priority: {}|Prioridad: {}|Prioridade: {}|Priorität: {}|Priorità: {}|Prioriteit: {}|Priorytet: {}|Приоритет: {}|Öncelik: {}|الأولوية: {}|优先级：{}|優先度: {}|우선순위: {}
+Cœurs utilisés…|Cores used…|Núcleos usados…|Núcleos usados…|Genutzte Kerne…|Core usati…|Gebruikte kernen…|Używane rdzenie…|Используемые ядра…|Kullanılan çekirdekler…|الأنوية المستخدمة…|使用的核心…|使用コア…|사용할 코어…
+Mode efficacité|Efficiency mode|Modo eficiencia|Modo de eficiência|Effizienzmodus|Modalità efficienza|Efficiëntiemodus|Tryb wydajności|Режим эффективности|Verimlilik modu|وضع الكفاءة|效率模式|効率モード|효율성 모드
+Mode efficacité activé|Efficiency mode on|Modo eficiencia activado|Modo de eficiência ativado|Effizienzmodus an|Modalità efficienza attivata|Efficiëntiemodus aan|Tryb wydajności włączony|Режим эффективности включён|Verimlilik modu açık|تم تفعيل وضع الكفاءة|已开启效率模式|効率モードを有効化|효율성 모드 켜짐
+Mode efficacité coupé|Efficiency mode off|Modo eficiencia desactivado|Modo de eficiência desativado|Effizienzmodus aus|Modalità efficienza disattivata|Efficiëntiemodus uit|Tryb wydajności wyłączony|Режим эффективности выключен|Verimlilik modu kapalı|أُوقف وضع الكفاءة|已关闭效率模式|効率モードを無効化|효율성 모드 꺼짐
+Ouvrir l'emplacement|Open location|Abrir ubicación|Abrir localização|Speicherort öffnen|Apri posizione|Locatie openen|Otwórz lokalizację|Открыть расположение|Konumu aç|فتح الموقع|打开位置|場所を開く|위치 열기
+Propriétés du fichier|File properties|Propiedades del archivo|Propriedades do ficheiro|Dateieigenschaften|Proprietà del file|Bestandseigenschappen|Właściwości pliku|Свойства файла|Dosya özellikleri|خصائص الملف|文件属性|ファイルのプロパティ|파일 속성
+Copier le chemin|Copy path|Copiar ruta|Copiar caminho|Pfad kopieren|Copia percorso|Pad kopiëren|Kopiuj ścieżkę|Копировать путь|Yolu kopyala|نسخ المسار|复制路径|パスをコピー|경로 복사
+Chemin copié|Path copied|Ruta copiada|Caminho copiado|Pfad kopiert|Percorso copiato|Pad gekopieerd|Skopiowano ścieżkę|Путь скопирован|Yol kopyalandı|نُسخ المسار|已复制路径|パスをコピーしました|경로 복사됨
+Rechercher en ligne|Search online|Buscar en línea|Pesquisar online|Online suchen|Cerca online|Online zoeken|Szukaj w internecie|Искать в интернете|İnternette ara|بحث على الإنترنت|在线搜索|オンラインで検索|온라인 검색
+Créer un vidage mémoire|Create memory dump|Crear volcado de memoria|Criar despejo de memória|Speicherabbild erstellen|Crea dump di memoria|Geheugendump maken|Utwórz zrzut pamięci|Создать дамп памяти|Bellek dökümü oluştur|إنشاء تفريغ للذاكرة|创建内存转储|メモリ ダンプを作成|메모리 덤프 만들기
+Vidage en cours…|Dumping…|Volcando…|A despejar…|Abbild wird erstellt…|Dump in corso…|Dump bezig…|Tworzenie zrzutu…|Создание дампа…|Döküm alınıyor…|جارٍ التفريغ…|正在转储…|ダンプ中…|덤프 중…
+Vidage enregistré sur le Bureau|Dump saved to the Desktop|Volcado guardado en el Escritorio|Despejo guardado no Ambiente de Trabalho|Abbild auf dem Desktop gespeichert|Dump salvato sul Desktop|Dump opgeslagen op bureaublad|Zrzut zapisany na Pulpicie|Дамп сохранён на рабочем столе|Döküm Masaüstü'ne kaydedildi|حُفظ التفريغ على سطح المكتب|转储已保存到桌面|ダンプをデスクトップに保存しました|덤프를 바탕 화면에 저장함
+Vidage impossible : {}|Dump failed: {}|Volcado fallido: {}|Despejo falhou: {}|Abbild fehlgeschlagen: {}|Dump non riuscito: {}|Dump mislukt: {}|Zrzut nieudany: {}|Ошибка дампа: {}|Döküm başarısız: {}|فشل التفريغ: {}|转储失败：{}|ダンプ失敗: {}|덤프 실패: {}
+Lecture disque|Disk read|Lectura de disco|Leitura de disco|Disk-Lesen|Lettura disco|Schijf lezen|Odczyt dysku|Чтение с диска|Disk okuma|قراءة القرص|磁盘读取|ディスク読み取り|디스크 읽기
+{} au total|{} in total|{} en total|{} no total|{} gesamt|{} in totale|{} totaal|łącznie {}|всего {}|toplam {}|{} إجمالًا|共 {}|合計 {}|총 {}
+Écriture disque|Disk write|Escritura de disco|Escrita em disco|Disk-Schreiben|Scrittura disco|Schijf schrijven|Zapis dysku|Запись на диск|Disk yazma|كتابة القرص|磁盘写入|ディスク書き込み|디스크 쓰기
+Fenêtre|Window|Ventana|Janela|Fenster|Finestra|Venster|Okno|Окно|Pencere|النافذة|窗口|ウィンドウ|창
+Utilisateur|User|Usuario|Utilizador|Benutzer|Utente|Gebruiker|Użytkownik|Пользователь|Kullanıcı|المستخدم|用户|ユーザー|사용자
+{} (efficacité)|{} (efficiency)|{} (eficiencia)|{} (eficiência)|{} (Effizienz)|{} (efficienza)|{} (efficiëntie)|{} (wydajność)|{} (эффективность)|{} (verimlilik)|{} (كفاءة)|{}（效率）|{} (効率)|{} (효율성)
+Type|Type|Tipo|Tipo|Typ|Tipo|Type|Typ|Тип|Tür|النوع|类型|種類|유형
+{}, administrateur|{}, administrator|{}, administrador|{}, administrador|{}, Administrator|{}, amministratore|{}, beheerder|{}, administrator|{}, администратор|{}, yönetici|{}، مسؤول|{}，管理员|{}、管理者|{}, 관리자
+Version|Version|Versión|Versão|Version|Versione|Versie|Wersja|Версия|Sürüm|الإصدار|版本|バージョン|버전
+Lancé par|Started by|Iniciado por|Iniciado por|Gestartet von|Avviato da|Gestart door|Uruchomiony przez|Запущено из|Başlatan|شغّله|启动者|起動元|실행한 프로그램
+Objets GDI / USER|GDI / USER objects|Objetos GDI / USER|Objetos GDI / USER|GDI-/USER-Objekte|Oggetti GDI / USER|GDI-/USER-objecten|Obiekty GDI / USER|Объекты GDI / USER|GDI / USER nesneleri|كائنات GDI / USER|GDI / USER 对象|GDI / USER オブジェクト|GDI / USER 개체
+Commande|Command|Comando|Comando|Befehl|Comando|Opdracht|Polecenie|Команда|Komut|الأمر|命令|コマンド|명령
+Export impossible|Export failed|Exportación fallida|Exportação falhou|Export fehlgeschlagen|Esportazione non riuscita|Exporteren mislukt|Eksport nieudany|Ошибка экспорта|Dışa aktarılamadı|فشل التصدير|导出失败|エクスポート失敗|내보내기 실패
+Liste exportée|List exported|Lista exportada|Lista exportada|Liste exportiert|Lista esportata|Lijst geëxporteerd|Lista wyeksportowana|Список экспортирован|Liste dışa aktarıldı|صُدّرت القائمة|列表已导出|一覧をエクスポートしました|목록 내보냄
+Fichier|File|Archivo|Ficheiro|Datei|File|Bestand|Plik|Файл|Dosya|الملف|文件|ファイル|파일
+Exécuter une tâche… (Ctrl+N)|Run a task… (Ctrl+N)|Ejecutar tarea… (Ctrl+N)|Executar tarefa… (Ctrl+N)|Task ausführen… (Strg+N)|Esegui attività… (Ctrl+N)|Taak uitvoeren… (Ctrl+N)|Uruchom zadanie… (Ctrl+N)|Новая задача… (Ctrl+N)|Görev çalıştır… (Ctrl+N)|تشغيل مهمة… (Ctrl+N)|运行任务… (Ctrl+N)|タスクの実行… (Ctrl+N)|작업 실행… (Ctrl+N)
+Toujours au premier plan|Always on top|Siempre visible|Sempre no topo|Immer im Vordergrund|Sempre in primo piano|Altijd op voorgrond|Zawsze na wierzchu|Поверх всех окон|Her zaman üstte|دائمًا في المقدمة|始终置顶|常に手前に表示|항상 위에 표시
+Exporter la liste (CSV)…|Export the list (CSV)…|Exportar la lista (CSV)…|Exportar a lista (CSV)…|Liste exportieren (CSV)…|Esporta la lista (CSV)…|Lijst exporteren (CSV)…|Eksportuj listę (CSV)…|Экспорт списка (CSV)…|Listeyi dışa aktar (CSV)…|تصدير القائمة (CSV)…|导出列表 (CSV)…|一覧をエクスポート (CSV)…|목록 내보내기(CSV)…
+Redémarrer l'Explorateur…|Restart Explorer…|Reiniciar el Explorador…|Reiniciar o Explorador…|Explorer neu starten…|Riavvia Esplora risorse…|Verkenner herstarten…|Uruchom ponownie Eksplorator…|Перезапустить Проводник…|Gezgini yeniden başlat…|إعادة تشغيل المستكشف…|重启资源管理器…|エクスプローラーを再起動…|탐색기 다시 시작…
+Redémarrer l'Explorateur ?|Restart Explorer?|¿Reiniciar el Explorador?|Reiniciar o Explorador?|Explorer neu starten?|Riavviare Esplora risorse?|Verkenner herstarten?|Uruchomić ponownie Eksplorator?|Перезапустить Проводник?|Gezgin yeniden başlatılsın mı?|إعادة تشغيل المستكشف؟|重启资源管理器？|エクスプローラーを再起動しますか？|탐색기를 다시 시작할까요?
+La barre des tâches et le Bureau disparaissent quelques secondes, et les dossiers ouverts se ferment. Utile quand Windows bugue.|The taskbar and Desktop vanish for a few seconds and open folders close. Useful when Windows glitches.|La barra de tareas y el Escritorio desaparecen unos segundos y se cierran las carpetas. Útil si Windows falla.|A barra de tarefas e o Ambiente de Trabalho somem uns segundos e as pastas fecham-se. Útil quando o Windows falha.|Taskleiste und Desktop verschwinden kurz, offene Ordner schließen sich. Hilft, wenn Windows spinnt.|La barra e il Desktop spariscono per qualche secondo e le cartelle si chiudono. Utile quando Windows fa i capricci.|Taakbalk en bureaublad verdwijnen enkele seconden en mappen sluiten. Handig als Windows hapert.|Pasek zadań i Pulpit znikną na kilka sekund, a foldery się zamkną. Przydatne, gdy Windows szwankuje.|Панель задач и рабочий стол исчезнут на пару секунд, папки закроются. Помогает при сбоях Windows.|Görev çubuğu ve Masaüstü birkaç saniye kaybolur, açık klasörler kapanır. Windows takılınca işe yarar.|يختفي شريط المهام وسطح المكتب ثوانٍ وتُغلق المجلدات. مفيد عند تعطل Windows.|任务栏和桌面会消失几秒，打开的文件夹会关闭。Windows 异常时有用。|タスクバーとデスクトップが数秒消え、開いたフォルダーが閉じます。Windows の不調時に有効です。|작업 표시줄과 바탕 화면이 몇 초간 사라지고 폴더가 닫힙니다. Windows 오류 시 유용합니다.
+Explorateur redémarré|Explorer restarted|Explorador reiniciado|Explorador reiniciado|Explorer neu gestartet|Esplora risorse riavviato|Verkenner herstart|Eksplorator uruchomiony ponownie|Проводник перезапущен|Gezgin yeniden başlatıldı|أُعيد تشغيل المستكشف|已重启资源管理器|エクスプローラーを再起動しました|탐색기 다시 시작됨
+Gestionnaire de Windows|Windows Task Manager|Administrador de tareas|Gestor de Tarefas|Windows Task-Manager|Gestione attività|Windows Taakbeheer|Menedżer zadań|Диспетчер задач|Görev Yöneticisi|مدير مهام Windows|Windows 任务管理器|タスク マネージャー|Windows 작업 관리자
+Moniteur de ressources|Resource Monitor|Monitor de recursos|Monitor de Recursos|Ressourcenmonitor|Monitoraggio risorse|Broncontrole|Monitor zasobów|Монитор ресурсов|Kaynak İzleyicisi|مراقب الموارد|资源监视器|リソース モニター|리소스 모니터
+Exécuter une tâche|Run a task|Ejecutar una tarea|Executar uma tarefa|Task ausführen|Esegui un'attività|Taak uitvoeren|Uruchom zadanie|Новая задача|Görev çalıştır|تشغيل مهمة|运行任务|タスクの実行|작업 실행
+Programme, dossier, document ou adresse web|Program, folder, document or web address|Programa, carpeta, documento o dirección web|Programa, pasta, documento ou endereço web|Programm, Ordner, Dokument oder Webadresse|Programma, cartella, documento o indirizzo web|Programma, map, document of webadres|Program, folder, dokument lub adres WWW|Программа, папка, документ или веб-адрес|Program, klasör, belge veya web adresi|برنامج أو مجلد أو مستند أو عنوان ويب|程序、文件夹、文档或网址|プログラム、フォルダー、文書、URL|프로그램, 폴더, 문서 또는 웹 주소
+En administrateur|As administrator|Como administrador|Como administrador|Als Administrator|Come amministratore|Als beheerder|Jako administrator|От администратора|Yönetici olarak|كمسؤول|以管理员身份|管理者として|관리자 권한으로
+Lancer|Run|Iniciar|Iniciar|Starten|Avvia|Starten|Uruchom|Запустить|Çalıştır|تشغيل|运行|実行|실행
+Lancé : {}|Started: {}|Iniciado: {}|Iniciado: {}|Gestartet: {}|Avviato: {}|Gestart: {}|Uruchomiono: {}|Запущено: {}|Başlatıldı: {}|شُغّل: {}|已启动：{}|起動: {}|실행됨: {}
+Lancement impossible : {}|Could not start: {}|No se pudo iniciar: {}|Não foi possível iniciar: {}|Start fehlgeschlagen: {}|Avvio non riuscito: {}|Starten mislukt: {}|Nie można uruchomić: {}|Не удалось запустить: {}|Başlatılamadı: {}|تعذر التشغيل: {}|无法启动：{}|起動できません: {}|실행할 수 없음: {}
+Cœurs utilisés par {}|Cores used by {}|Núcleos usados por {}|Núcleos usados por {}|Genutzte Kerne: {}|Core usati da {}|Kernen gebruikt door {}|Rdzenie dla {}|Ядра для {}|{} için çekirdekler|الأنوية المستخدمة من {}|{} 使用的核心|{} の使用コア|{}이(가) 사용할 코어
+Tous|All|Todos|Todos|Alle|Tutti|Alle|Wszystkie|Все|Tümü|الكل|全部|すべて|모두
+Appliquer|Apply|Aplicar|Aplicar|Anwenden|Applica|Toepassen|Zastosuj|Применить|Uygula|تطبيق|应用|適用|적용
+Cœurs appliqués|Cores applied|Núcleos aplicados|Núcleos aplicados|Kerne übernommen|Core applicati|Kernen toegepast|Zastosowano rdzenie|Ядра применены|Çekirdekler uygulandı|طُبقت الأنوية|已应用核心设置|コア設定を適用|코어 적용됨
+Processeur|Processor|Procesador|Processador|Prozessor|Processore|Processor|Procesor|Процессор|İşlemci|المعالج|处理器|プロセッサ|프로세서
+Mémoire|Memory|Memoria|Memória|Arbeitsspeicher|Memoria|Geheugen|Pamięć|Память|Bellek|الذاكرة|内存|メモリ|메모리
+Carte graphique|Graphics card|Tarjeta gráfica|Placa gráfica|Grafikkarte|Scheda grafica|Videokaart|Karta graficzna|Видеокарта|Ekran kartı|بطاقة الرسوم|显卡|グラフィックス カード|그래픽 카드
+Disque {} ({})|Disk {} ({})|Disco {} ({})|Disco {} ({})|Disk {} ({})|Disco {} ({})|Schijf {} ({})|Dysk {} ({})|Диск {} ({})|Disk {} ({})|القرص {} ({})|磁盘 {} ({})|ディスク {} ({})|디스크 {} ({})
+Disque {}|Disk {}|Disco {}|Disco {}|Disk {}|Disco {}|Schijf {}|Dysk {}|Диск {}|Disk {}|القرص {}|磁盘 {}|ディスク {}|디스크 {}
+Disque dur|Hard drive|Disco duro|Disco rígido|Festplatte|Disco rigido|Harde schijf|Dysk twardy|Жёсткий диск|Sabit disk|قرص صلب|机械硬盘|ハード ディスク|하드 디스크
+Global|Overall|Global|Global|Gesamt|Globale|Totaal|Ogółem|Общая|Genel|إجمالي|总体|全体|전체
+Par cœur|Per core|Por núcleo|Por núcleo|Pro Kern|Per core|Per kern|Na rdzeń|По ядрам|Çekirdek başına|لكل نواة|按核心|コアごと|코어별
+Utilisation sur {}|Usage over {}|Uso en {}|Uso em {}|Auslastung über {}|Uso in {}|Gebruik over {}|Użycie w ciągu {}|Загрузка за {}|Son {} kullanımı|الاستخدام خلال {}|最近 {} 使用率|{} 間の使用率|{} 동안 사용률
+Utilisation|Usage|Uso|Utilização|Auslastung|Uso|Gebruik|Użycie|Загрузка|Kullanım|الاستخدام|使用率|使用率|사용률
+Vitesse|Speed|Velocidad|Velocidade|Geschwindigkeit|Velocità|Snelheid|Szybkość|Скорость|Hız|السرعة|速度|速度|속도
+Vitesse de base|Base speed|Velocidad base|Velocidade base|Basistakt|Velocità di base|Basissnelheid|Szybkość bazowa|Базовая скорость|Temel hız|السرعة الأساسية|基准速度|基本速度|기본 속도
+Cœurs / logiques|Cores / logical|Núcleos / lógicos|Núcleos / lógicos|Kerne / logisch|Core / logici|Kernen / logisch|Rdzenie / logiczne|Ядра / логические|Çekirdek / mantıksal|الأنوية / المنطقية|核心 / 逻辑|コア / 論理|코어 / 논리
+PC allumé depuis|PC on for|PC encendido desde hace|PC ligado há|PC läuft seit|PC acceso da|Pc aan sinds|Komputer włączony od|ПК работает|Açık kalma süresi|الجهاز يعمل منذ|开机时长|稼働時間|PC 작동 시간
+Virtualisation|Virtualization|Virtualización|Virtualização|Virtualisierung|Virtualizzazione|Virtualisatie|Wirtualizacja|Виртуализация|Sanallaştırma|المحاكاة الافتراضية|虚拟化|仮想化|가상화
+Activée|Enabled|Activada|Ativada|Aktiviert|Attivata|Ingeschakeld|Włączona|Включена|Etkin|مفعّلة|已启用|有効|사용
+Désactivée|Disabled|Desactivada|Desativada|Deaktiviert|Disattivata|Uitgeschakeld|Wyłączona|Отключена|Devre dışı|معطّلة|已禁用|無効|사용 안 함
+Cache L1 / L2 / L3|L1 / L2 / L3 cache|Caché L1 / L2 / L3|Cache L1 / L2 / L3|L1- / L2- / L3-Cache|Cache L1 / L2 / L3|L1- / L2- / L3-cache|Pamięć L1 / L2 / L3|Кэш L1 / L2 / L3|L1 / L2 / L3 önbellek|ذاكرة L1 / L2 / L3|L1 / L2 / L3 缓存|L1 / L2 / L3 キャッシュ|L1 / L2 / L3 캐시
+Sockets|Sockets|Sockets|Sockets|Sockel|Socket|Sockets|Gniazda|Сокеты|Yuvalar|المقابس|插槽|ソケット|소켓
+Répartition|Breakdown|Distribución|Distribuição|Aufteilung|Ripartizione|Verdeling|Podział|Распределение|Dağılım|التوزيع|分布|内訳|구성
+Utilisée|Used|En uso|Em uso|Verwendet|In uso|In gebruik|W użyciu|Используется|Kullanılan|مستخدمة|已用|使用中|사용 중
+en cache (réutilisable)|cached (reusable)|en caché (reutilizable)|em cache (reutilizável)|im Cache (wiederverwendbar)|in cache (riutilizzabile)|in cache (herbruikbaar)|w pamięci podręcznej (do odzyskania)|кэш (можно освободить)|önbellekte (yeniden kullanılabilir)|مخبأة (قابلة لإعادة الاستخدام)|缓存（可重用）|キャッシュ（再利用可）|캐시됨(재사용 가능)
+libre|free|libre|livre|frei|libera|vrij|wolna|свободно|boş|حرة|空闲|空き|여유
+Disponible|Available|Disponible|Disponível|Verfügbar|Disponibile|Beschikbaar|Dostępna|Доступно|Kullanılabilir|متاحة|可用|利用可能|사용 가능
+En cache|Cached|En caché|Em cache|Im Cache|In cache|In cache|W pamięci podręcznej|Кэшировано|Önbellekte|مخبأة|已缓存|キャッシュ済み|캐시됨
+Compressée|Compressed|Comprimida|Comprimida|Komprimiert|Compressa|Gecomprimeerd|Skompresowana|Сжато|Sıkıştırılmış|مضغوطة|已压缩|圧縮済み|압축됨
+Allouée / limite|Committed / limit|Asignada / límite|Alocada / limite|Zugesichert / Limit|Allocata / limite|Toegewezen / limiet|Zadeklarowana / limit|Выделено / предел|Ayrılan / sınır|المخصصة / الحد|已提交 / 上限|コミット済み / 上限|커밋됨 / 한도
+Réserve paginée|Paged pool|Bloque paginado|Conjunto paginado|Auslagerungspool|Pool di paging|Wisselbare pool|Pula stronicowana|Выгружаемый пул|Disk belleği havuzu|المجمع المرحّل|分页池|ページ プール|페이징 풀
+Réserve non paginée|Non-paged pool|Bloque no paginado|Conjunto não paginado|Nicht ausgelagerter Pool|Pool non di paging|Niet-wisselbare pool|Pula niestronicowana|Невыгружаемый пул|Disk belleksiz havuz|المجمع غير المرحّل|非分页池|非ページ プール|비페이징 풀
+Emplacements|Slots|Ranuras|Slots|Steckplätze|Slot|Sleuven|Gniazda RAM|Слоты|Yuvalar|الفتحات|插槽|スロット|슬롯
+{} sur {} utilisés|{} of {} used|{} de {} usadas|{} de {} usados|{} von {} belegt|{} di {} usati|{} van {} gebruikt|Zajęte: {} z {}|Занято {} из {}|{2} yuvadan {1} dolu|{} من {} مستخدمة|已用 {} / {}|{2} 中 {1} 使用|{2}개 중 {1}개 사용
+Copie|Copy|Copia|Cópia|Kopieren|Copia|Kopiëren|Kopiowanie|Копирование|Kopyalama|نسخ|复制|コピー|복사
+Décodage vidéo|Video decode|Decodificación de vídeo|Descodificação de vídeo|Videodekodierung|Decodifica video|Video decoderen|Dekodowanie wideo|Декодирование видео|Video çözme|فك ترميز الفيديو|视频解码|ビデオ デコード|비디오 디코딩
+Encodage vidéo|Video encode|Codificación de vídeo|Codificação de vídeo|Videokodierung|Codifica video|Video coderen|Kodowanie wideo|Кодирование видео|Video kodlama|ترميز الفيديو|视频编码|ビデオ エンコード|비디오 인코딩
+Mémoire partagée|Shared memory|Memoria compartida|Memória partilhada|Geteilter Speicher|Memoria condivisa|Gedeeld geheugen|Pamięć współdzielona|Общая память|Paylaşılan bellek|الذاكرة المشتركة|共享内存|共有メモリ|공유 메모리
+Température|Temperature|Temperatura|Temperatura|Temperatur|Temperatura|Temperatuur|Temperatura|Температура|Sıcaklık|الحرارة|温度|温度|온도
+Ventilateur|Fan|Ventilador|Ventoinha|Lüfter|Ventola|Ventilator|Wentylator|Вентилятор|Fan|المروحة|风扇|ファン|팬
+{} tr/min|{} rpm|{} rpm|{} rpm|{} U/min|{} giri/min|{} tpm|{} obr./min|{} об/мин|{} dev/dk|{} د/د|{} 转/分|{} rpm|{} rpm
+Pilote|Driver|Controlador|Driver|Treiber|Driver|Driver|Sterownik|Драйвер|Sürücü|التعريف|驱动|ドライバー|드라이버
+Calcul|Compute|Cálculo|Cálculo|Berechnung|Calcolo|Rekenen|Obliczenia|Вычисления|Hesaplama|الحوسبة|计算|演算|연산
+Calcul {}|Compute {}|Cálculo {}|Cálculo {}|Berechnung {}|Calcolo {}|Rekenen {}|Obliczenia {}|Вычисления {}|Hesaplama {}|الحوسبة {}|计算 {}|演算 {}|연산 {}
+Moteur {}|Engine {}|Motor {}|Motor {}|Engine {}|Motore {}|Engine {}|Silnik {}|Модуль {}|Motor {}|المحرك {}|引擎 {}|エンジン {}|엔진 {}
+Temps d'activité sur {}|Active time over {}|Tiempo activo en {}|Tempo ativo em {}|Aktive Zeit über {}|Tempo attivo in {}|Actieve tijd over {}|Czas aktywności w ciągu {}|Время активности за {}|Son {} etkin süre|وقت النشاط خلال {}|最近 {} 活动时间|{} 間のアクティブ時間|{} 동안 활성 시간
+Débit : lecture et écriture|Throughput: read and write|Velocidad: lectura y escritura|Débito: leitura e escrita|Durchsatz: Lesen und Schreiben|Velocità: lettura e scrittura|Doorvoer: lezen en schrijven|Przepustowość: odczyt i zapis|Скорость: чтение и запись|Hız: okuma ve yazma|المعدل: قراءة وكتابة|速率：读取和写入|速度: 読み取りと書き込み|속도: 읽기 및 쓰기
+Activité|Activity|Actividad|Atividade|Aktivität|Attività|Activiteit|Aktywność|Активность|Etkinlik|النشاط|活动|アクティビティ|활동
+Lecture|Read|Lectura|Leitura|Lesen|Lettura|Lezen|Odczyt|Чтение|Okuma|قراءة|读取|読み取り|읽기
+Écriture|Write|Escritura|Escrita|Schreiben|Scrittura|Schrijven|Zapis|Запись|Yazma|كتابة|写入|書き込み|쓰기
+Temps de réponse|Response time|Tiempo de respuesta|Tempo de resposta|Antwortzeit|Tempo di risposta|Responstijd|Czas odpowiedzi|Время отклика|Yanıt süresi|زمن الاستجابة|响应时间|応答時間|응답 시간
+Capacité|Capacity|Capacidad|Capacidade|Kapazität|Capacità|Capaciteit|Pojemność|Ёмкость|Kapasite|السعة|容量|容量|용량
+Espace libre|Free space|Espacio libre|Espaço livre|Freier Speicher|Spazio libero|Vrije ruimte|Wolne miejsce|Свободно|Boş alan|المساحة الحرة|可用空间|空き容量|여유 공간
+Débit : réception et envoi, sur {}|Throughput: download and upload, over {}|Velocidad: recepción y envío, en {}|Débito: receção e envio, em {}|Durchsatz: Empfang und Versand, über {}|Velocità: ricezione e invio, in {}|Doorvoer: ontvangst en verzending, over {}|Przepustowość: odbiór i wysyłanie, w ciągu {}|Скорость: приём и отдача за {}|Hız: alma ve gönderme, son {}|المعدل: استقبال وإرسال خلال {}|速率：接收和发送，最近 {}|速度: 受信と送信、{} 間|속도: 수신 및 송신, {}
+Réception|Download|Recepción|Receção|Empfang|Ricezione|Ontvangst|Odbiór|Приём|Alma|استقبال|接收|受信|수신
+Envoi|Upload|Envío|Envio|Versand|Invio|Verzending|Wysyłanie|Отдача|Gönderme|إرسال|发送|送信|송신
+Vitesse du lien|Link speed|Velocidad del enlace|Velocidade da ligação|Verbindungsrate|Velocità del collegamento|Verbindingssnelheid|Szybkość łącza|Скорость линии|Bağlantı hızı|سرعة الرابط|链路速度|リンク速度|링크 속도
+Reçu / envoyé|Received / sent|Recibido / enviado|Recebido / enviado|Empfangen / gesendet|Ricevuti / inviati|Ontvangen / verzonden|Odebrano / wysłano|Получено / отправлено|Alınan / gönderilen|مستلم / مرسل|已接收 / 已发送|受信 / 送信|수신 / 송신
+Adresse IPv4|IPv4 address|Dirección IPv4|Endereço IPv4|IPv4-Adresse|Indirizzo IPv4|IPv4-adres|Adres IPv4|Адрес IPv4|IPv4 adresi|عنوان IPv4|IPv4 地址|IPv4 アドレス|IPv4 주소
+Adresse IPv6|IPv6 address|Dirección IPv6|Endereço IPv6|IPv6-Adresse|Indirizzo IPv6|IPv6-adres|Adres IPv6|Адрес IPv6|IPv6 adresi|عنوان IPv6|IPv6 地址|IPv6 アドレス|IPv6 주소
+Adresse MAC|MAC address|Dirección MAC|Endereço MAC|MAC-Adresse|Indirizzo MAC|MAC-adres|Adres MAC|MAC-адрес|MAC adresi|عنوان MAC|MAC 地址|MAC アドレス|MAC 주소

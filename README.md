@@ -58,6 +58,26 @@ No account, no ads. Your measurements stay on your PC. Vigie only uses the inter
 
 Windows Settings > Apps > Vigie > Uninstall. If Vigie was replacing Task Manager, the Windows one comes back automatically.
 
+## Build from source
+
+Vigie is written in C++17 with Dear ImGui and DirectX 11. You can build it on Linux or in WSL on Windows:
+
+```bash
+sudo apt install g++-mingw-w64-x86-64 python3
+bash build.sh
+```
+
+The result is `build/Vigie.exe`.
+
+| Folder | Contents |
+|---|---|
+| `src` | Vigie's code: `main.cpp` for the window and monitor, `sys.cpp` for the measurements, `setup.cpp` for the installer |
+| `tr` | Translations. The French text is the key, then one column per language |
+| `res` | Icon, fonts and embedded tables |
+| `third_party` | Dear ImGui and JSON for Modern C++ |
+
+Licenses for the third-party components are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
 ## Found a bug or have an idea?
 
 Open a ticket in the **Issues** tab, with your Windows version and graphics card.

@@ -1,0 +1,22 @@
+#include <windows.h>
+1 ICON "app.ico"
+1 24 "app.manifest"
+101 RCDATA "Regular.otf"
+102 RCDATA "Medium.otf"
+103 RCDATA "SemiBold.otf"
+104 RCDATA "lang.txt"
+105 RCDATA "prog.txt"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "040C04B0" BEGIN
+  VALUE "CompanyName","Quantic Crafting"
+  VALUE "LegalCopyright","\251 2026 Quantic Crafting"
+  VALUE "FileDescription","Vigie"
+  VALUE "ProductName","Vigie"
+  VALUE "FileVersion","1.0"
+  VALUE "OriginalFilename","Vigie.exe"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation",0x040C,1200 END
+END

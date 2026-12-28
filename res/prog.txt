@@ -1,0 +1,69 @@
+4|Le cœur de Windows : il gère la mémoire, les disques et les pilotes.|system,secure system
+4|Garde en mémoire tous les réglages de Windows et des programmes.|registry
+4|Compresse la mémoire pour éviter que le PC rame quand elle se remplit.|memory compression
+4|Prépare Windows au démarrage du PC.|smss.exe,wininit.exe
+4|Une pièce de base de Windows, dont tous les programmes ont besoin.|csrss.exe
+4|Gère l'ouverture de session et le verrouillage du PC.|winlogon.exe
+4|Démarre et arrête tous les services de Windows.|services.exe
+4|Vérifie les mots de passe et protège les comptes.|lsass.exe,lsaiso.exe
+4|Fait tourner les services de Windows : réseau, son, mises à jour… Il y en a beaucoup à la fois, c'est normal.|svchost.exe
+4|Dessine toutes les fenêtres à l'écran. Il prend toujours un peu de VRAM, c'est normal.|dwm.exe
+4|Gère les polices de caractères.|fontdrvhost.exe
+3|Fait marcher des appareils : USB, Wi-Fi, capteurs, écrans sans fil.|wudfhost.exe,dashost.exe,wlanext.exe,devicecensus.exe
+3|Affiche le Bureau, la barre des tâches et les dossiers.|explorer.exe
+3|Affiche le menu Démarrer, les notifications et les réglages rapides.|sihost.exe,shellhost.exe,shellexperiencehost.exe,startmenuexperiencehost.exe
+2|La recherche de Windows : elle classe tes fichiers pour les retrouver vite.|searchhost.exe,searchapp.exe,searchindexer.exe,searchprotocolhost.exe,searchfilterhost.exe
+3|Exécute des petites tâches de Windows en arrière-plan.|taskhostw.exe,taskhost.exe,backgroundtaskhost.exe,taskeng.exe
+3|Fait marcher les applis du Store et vérifie leurs autorisations.|runtimebroker.exe,applicationframehost.exe,useroobebroker.exe,wwahost.exe
+3|Gère le clavier, la saisie de texte et les emojis.|ctfmon.exe,textinputhost.exe,tabtip.exe,chsime.exe
+3|Fait passer le son du PC et ses effets.|audiodg.exe
+2|Gère les imprimantes. Inutile si tu n'imprimes pas.|spoolsv.exe,splwow64.exe,printisolationhost.exe
+2|Affiche les fenêtres de texte d'autres programmes.|conhost.exe,openconsole.exe
+3|Lance de petits morceaux de Windows ou de pilotes pour d'autres programmes.|dllhost.exe,rundll32.exe,regsvr32.exe
+3|Donne des infos sur le PC aux programmes qui les demandent.|wmiprvse.exe,wmiadap.exe,unsecapp.exe,scrcons.exe
+3|Installe les mises à jour de Windows. Il peut beaucoup travailler, c'est temporaire.|trustedinstaller.exe,tiworker.exe,mousocoreworker.exe,usoclient.exe,wuauclt.exe,musnotification.exe,musnotifyicon.exe,updatenotificationmgr.exe,wuaucltcore.exe
+3|Affiche l'écran de verrouillage ou les demandes d'autorisation.|lockapp.exe,logonui.exe,consent.exe,credentialuibroker.exe
+2|Prépare des rapports pour Microsoft, par exemple quand un programme plante. Il s'arrête tout seul.|compattelrunner.exe,werfault.exe,werfaultsecure.exe,wermgr.exe,wsqmcons.exe
+3|Entretien de Windows : sauvegardes, licence, réparations.|vssvc.exe,sppsvc.exe,sppextcomobj.exe,slui.exe,aggregatorhost.exe,dismhost.exe,wbengine.exe,sdiagnhost.exe
+7|La protection intégrée de Windows (Defender) : elle surveille les virus et les fichiers dangereux.|msmpeng.exe,nissrv.exe,mpdefendercoreservice.exe,mpcmdrun.exe,securityhealthservice.exe,securityhealthsystray.exe,securityhealthhost.exe,smartscreen.exe,sgrmbroker.exe,mpdlpservice.exe
+7|Ton antivirus.|avast*,avg*,avp.exe,avpui.exe,bdagent.exe,bdservicehost.exe,vsserv.exe,ekrn.exe,egui.exe,eguiproxy.exe,mbam*,malwarebytes*,norton*,nsservice.exe,mcafee*,mcshield.exe,avira*,sophos*,f-secure*
+1|Une application fournie avec Windows.|systemsettings.exe,systemsettingsbroker.exe,notepad.exe,mspaint.exe,calculatorapp.exe,calc.exe,win32calc.exe,snippingtool.exe,screenclippinghost.exe,photos.exe,microsoft.photos.exe,microsoft.media.player.exe,wmplayer.exe,mmc.exe,regedit.exe,winstore.app.exe,charmap.exe,hxoutlook.exe,hxtsr.exe
+1|Affiche la météo et les actualités dans la barre des tâches.|widgets.exe,widgetservice.exe,widgetboard.exe
+1|Relie ton téléphone au PC.|phoneexperiencehost.exe,yourphone.exe,yourphoneappproxy.exe,crossdeviceservice.exe,crossdeviceresume.exe
+1|La barre de jeu Xbox : captures d'écran et enregistrement des parties.|gamebar.exe,gamebarftserver.exe,gamebarpresencewriter.exe,xboxgamebarwidgets.exe,xboxgamebarspotify.exe,bcastdvr.exe,broadcastdvrserver.exe
+2|Fait marcher les jeux Xbox, le Game Pass et les manettes.|gamingservices.exe,gamingservicesnet.exe,xboxpcapp.exe,xboxpcappft.exe,xboxpctray.exe,xboxapp.exe,gameinputsvc.exe,gameinputredistservice.exe
+1|Surveille l'activité ou les températures du PC.|taskmgr.exe,resmon.exe,perfmon.exe,procexp64.exe,procexp.exe,msiafterburner.exe,rtss.exe,hwinfo64.exe,hwmonitor*,cpuz*,gpu-z*,rtsshookldr*,encoderserver*
+1|C'est Vigie, le logiciel que tu regardes.|vigie.exe
+1|Une fenêtre de commandes. Normal si toi ou un programme l'avez ouverte.|cmd.exe,powershell.exe,pwsh.exe,windowsterminal.exe,powershell_ise.exe,bash.exe,wsl.exe,mintty.exe
+0|Exécute un script. À surveiller si tu n'as rien lancé toi-même.|wscript.exe,cscript.exe,mshta.exe
+2|Installe ou désinstalle un programme. Laisse-le finir.|msiexec.exe,setup.exe,install.exe,installer.exe
+2|Affiche des pages web à l'intérieur d'autres programmes. Le fermer peut les vider ou les faire planter.|msedgewebview2.exe
+1|Ton navigateur web. Un processus par onglet ou extension, c'est normal.|chrome.exe,msedge.exe,firefox.exe,opera.exe,opera_gx.exe,brave.exe,vivaldi.exe,arc.exe,librewolf.exe,zen.exe,tor.exe
+1|Copie tes fichiers sur Internet et les garde à jour.|onedrive.exe,onedrive.sync.service.exe,filecoauth.exe,dropbox.exe,googledrivefs.exe,icloud*,megasync.exe,nextcloud.exe,pcloud.exe,synologydrive*
+1|Messagerie et appels.|discord.exe,ms-teams.exe,teams.exe,slack.exe,whatsapp.exe,whatsapp.root.exe,telegram.exe,signal.exe,skype.exe,zoom.exe,messenger.exe,element.exe,ts3client_win64.exe,teamspeak.exe,mumble.exe
+1|Lit de la musique ou des vidéos.|spotify.exe,deezer.exe,itunes.exe,applemusic.exe,vlc.exe,foobar2000.exe,winamp.exe,tidal.exe,musicbee.exe,mpc-hc64.exe,mpv.exe,plex.exe,amazon music.exe
+1|Création musicale : enregistrement, mixage ou plugins audio.|reaper.exe,reaper_host*,ableton*,fl64.exe,fl.exe,ilbridge.exe,cubase*,studio one.exe,bitwig*,audacity.exe,reason.exe,protools.exe,vstbridge*,guitar rig*,kontakt*,sforzando.exe,maschine*
+2|Pilote ou réglages du son.|voicemeeter*,vbaudio*,focusrite*,asio*,rtkauduservice64.exe,rtkngui64.exe,ravcpl64.exe,ravbg64.exe,rthdvcpl.exe,nahimic*,wavessvc64.exe,wavessyssvc64.exe,steelseriessonar.exe,dolbydax*,umc*,equalizerapo*
+1|Création d'images, de dessins ou de 3D.|photoshop.exe,illustrator.exe,indesign.exe,gimp*,krita.exe,inkscape.exe,blender.exe,affinity*,lightburn.exe,figma.exe,paintdotnet.exe,aseprite.exe
+1|Enregistre, diffuse ou monte de la vidéo.|obs64.exe,obs32.exe,obs-browser-page.exe,streamlabs*,medal.exe,resolve.exe,adobe premiere*,afterfx.exe,capcut.exe,shotcut.exe,kdenlive.exe,handbrake.exe,ffmpeg.exe
+1|Bureautique : documents, tableaux, notes ou mails.|winword.exe,excel.exe,powerpnt.exe,onenote.exe,onenotem.exe,outlook.exe,olk.exe,soffice.exe,soffice.bin,thunderbird.exe,notion.exe,obsidian.exe,evernote.exe,wps.exe
+1|Met Microsoft Office à jour et l'aide à démarrer vite.|officeclicktorun.exe,appvshnotify.exe,msosync.exe,sdxhelper.exe,ai.exe,aimgr.exe
+1|Boutique et lanceur de jeux. À garder si ton jeu passe par lui.|steam.exe,steamwebhelper.exe,steamservice.exe,epicgameslauncher.exe,epicwebhelper.exe,battle.net.exe,riotclient*,eadesktop.exe,eabackgroundservice.exe,ealocalhostsvc.exe,origin.exe,upc.exe,ubisoftconnect.exe,uplaywebcore.exe,galaxyclient*,rockstar*,itch.exe,playnite*
+2|L'anti-triche d'un jeu. Sans lui, le jeu refuse de se lancer.|easyanticheat*,beservice*,vgc.exe,vgtray.exe,faceit*,eaanticheat*,xhunter1*
+2|Logiciel de ta carte graphique : pilote, réglages et superposition en jeu.|nvcontainer.exe,nvdisplay.container.exe,nvidia*,nvsphelper64.exe,nvbroadcast*,nvoawrappercache.exe,nvtelemetry*,radeonsoftware.exe,amdrsserv.exe,amdrssrcext.exe,atieclxx.exe,atiesrxx.exe,amdow.exe,cncmd.exe,amdfendrsr.exe,amdinstallmanager.exe,igfx*,igcc*,intelcphds*,intelcphecisvc.exe,oneapp.igcc*,intelgraphicssoftware*,presentmonservice.exe
+2|Gère ta souris, ton clavier, ton casque, ta manette ou leurs lumières.|lghub*,logioptions*,logi_*,razer*,rzsdk*,rzsynapse*,gamemanagerservice*,icue*,corsair*,steelseriesgg*,steelseriesengine*,wootility*,ds4windows.exe,hyperx*,roccat*,openrgb.exe,signalrgb*,synaptics*,syntpenh.exe,etdctrl.exe,elan*
+2|Outil du fabricant de ton PC ou de ta carte mère.|armourycrate*,armourysocketserver.exe,asus*,atkexcomsvc.exe,rogliveservice.exe,lightingservice.exe,lenovo*,dell*,msi_central*,msi.central*,mysticlight*,acer*,predator*,gigabyte*,rgbfusion*,omen*,hpsupport*
+1|Décore le Bureau : fond animé ou gadgets. Il peut faire travailler la carte graphique.|wallpaper32.exe,wallpaper64.exe,wallpaperservice32.exe,webwallpaper32.exe,lively.exe,rainmeter.exe
+1|Outils de fond d'Adobe : licence, mises à jour, synchronisation.|creative cloud*,ccxprocess.exe,cclibrary.exe,coresync.exe,adobeipcbroker.exe,adobeupdateservice.exe,agsservice.exe,agmservice.exe,adobecollabsync.exe,adobenotificationclient.exe,adobe desktop service.exe,adobe cef helper.exe,armsvc.exe,adobearm.exe,acrotray.exe
+1|Ouvre les fichiers PDF.|acrobat.exe,acrord32.exe,acrocef.exe,sumatrapdf.exe,foxitpdfreader.exe,foxitreader.exe
+1|Cherche des mises à jour pour un programme.|googleupdate.exe,updater.exe,update.exe,microsoftedgeupdate.exe,msedgeupdate.exe,googleupdater*,jusched.exe,jucheck.exe
+1|Attend au cas où un programme plante, pour envoyer un rapport.|crashpad_handler.exe,unitycrashhandler64.exe,unitycrashhandler32.exe,crashreportclient.exe,crashhelper.exe
+1|Fait tourner un autre programme, écrit en Java, Python ou autre (Minecraft, par exemple).|java.exe,javaw.exe,python.exe,pythonw.exe,node.exe,dotnet.exe,ruby.exe,php.exe,electron.exe
+1|Outil de développement.|code.exe,devenv.exe,idea64.exe,pycharm64.exe,rider64.exe,notepad++.exe,sublime_text.exe,cursor.exe,unity.exe,unity hub.exe,unrealeditor.exe,godot*,git.exe,github*,docker*,com.docker*
+1|Un ordinateur virtuel ou Linux qui tourne dans Windows. Il peut prendre beaucoup de RAM.|vmmem,vmmemwsl,vmwp.exe,vmcompute.exe,vmms.exe,virtualbox*,vboxsvc.exe,vmware*,wslservice.exe,wslhost.exe
+1|Télécharge des fichiers. Il peut ralentir ta connexion.|qbittorrent.exe,utorrent.exe,bittorrent.exe,transmission-qt.exe,deluge.exe,jdownloader*,idman.exe,fdm.exe
+1|Contrôle d'un PC à distance. Ferme-le si tu ne t'en sers pas.|teamviewer*,anydesk.exe,rustdesk.exe,parsec*,tv_w32.exe,tv_x64.exe,mstsc.exe,remoting_host.exe
+2|Ton VPN. Le fermer peut couper ta connexion.|nordvpn*,protonvpn*,openvpn*,expressvpn*,mullvad*,wireguard.exe,surfshark*,cyberghost*,tailscale*,warp-svc.exe
+1|Assistant ou modèle d'intelligence artificielle.|claude.exe,chatgpt.exe,copilot.exe,m365copilot.exe,perplexity.exe,ollama*,lm studio.exe
+1|Petit outil pratique que tu as installé.|7zfm.exe,7zg.exe,winrar.exe,everything.exe,powertoys*,sharex.exe,lightshot.exe,flux.exe,autohotkey*,ccleaner*,keepass*,bitwarden.exe,1password.exe
+2|Un service installé par un autre logiciel ou un appareil (imprimante, iPhone, base de données).|mdnsresponder.exe,sqlservr.exe,mysqld.exe,postgres.exe,epson*,canon*,applemobiledeviceservice.exe,ipodservice.exe,ituneshelper.exe
